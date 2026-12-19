@@ -2,7 +2,7 @@
 # gelir (.github/dependabot.yml) ve CI'da Trivy ile taranir.
 
 # --- Arayuz derlemesi ---------------------------------------------------------
-FROM node:22.23.5-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a AS frontend
+FROM node:26.15.0-alpine@sha256:df75aada7d777a1df91caffb68473c444bd6c9704280d878e6d66b4f638a58d3 AS frontend
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci --no-audit --no-fund
